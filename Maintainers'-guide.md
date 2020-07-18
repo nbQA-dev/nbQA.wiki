@@ -29,5 +29,5 @@ Deploying a new version of the package
 5. Deploy:
 
    ```
-   twine upload dist/*
+   twine upload dist/nbqa-<version number>*
    ```
