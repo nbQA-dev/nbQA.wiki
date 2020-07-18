@@ -31,3 +31,8 @@ Deploying a new version of the package
    ```
    twine upload dist/nbqa-<version number>*
    ```
+
+Building documentation
+----------------------
+
+Go to https://readthedocs.org/projects/nbqa/ and press `build`
