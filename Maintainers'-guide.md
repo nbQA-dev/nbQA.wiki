@@ -6,6 +6,7 @@ Deploying a new version of the package
    ```
    bumpversion patch setup.py nbqa/__init__.py
    ```
+   and update the version number in the readme. Git add, git commit, git push.
 
 2. Tag:
 
