@@ -41,5 +41,5 @@ Go to https://readthedocs.org/projects/nbqa/ and press `build`
 Update mirrors
 --------------
 ```
-. push-to-mirrors.sh
+. push-to-mirrors.sh <version number>
 ```
