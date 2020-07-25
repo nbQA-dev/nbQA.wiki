@@ -6,7 +6,11 @@ Deploying a new version of the package
    ```
    bumpversion patch setup.py nbqa/__init__.py
    ```
-   and update the version number in the readme. Git add, git commit, git push.
+   and then
+   - update the version number in the readme
+   - git add .
+   - git commit;
+   - git push.
 
 2. Tag:
 
@@ -37,9 +41,3 @@ Building documentation
 ----------------------
 
 Go to https://readthedocs.org/projects/nbqa/ and press `build`
-
-Update mirrors
---------------
-```
-. push-to-mirrors.sh <version number>
-```
