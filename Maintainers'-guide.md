@@ -37,6 +37,8 @@ Deploying a new version of the package
    twine upload dist/nbqa-<version number>*
    ```
 
+6. Update gist at https://gist.github.com/MarcoGorelli/c98f8ef48a5577865f06245a46b3a681
+
 Building documentation
 ----------------------
 
