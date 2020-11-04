@@ -1,6 +1,11 @@
 Deploying a new version of the package
 --------------------------------------
 
+Note
+----
+
+Before 0.4.0, make sure to push changes to demo
+
 1. Bump the version number:
 
    ```
