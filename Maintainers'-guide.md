@@ -1,11 +1,6 @@
 Deploying a new version of the package
 --------------------------------------
 
-Note
-----
-
-Before 0.4.0, make sure to push changes to demo
-
 1. Bump the version number:
 
    ```
@@ -21,7 +16,7 @@ Before 0.4.0, make sure to push changes to demo
 
    ```
    git tag -a <version number goes here>
-   git push origin <version number goes here>
+   git push upstream <version number goes here>
    ```
 
 3. Build:
