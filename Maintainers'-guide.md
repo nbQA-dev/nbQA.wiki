@@ -43,3 +43,4 @@ Building documentation
 ----------------------
 
 Go to https://readthedocs.org/projects/nbqa/ and press `build`
+Make sure that MarcoGorelli/nbQA:master is up-to-date with nbQA-dev/nbQA:master!
